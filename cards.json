@@ -1,0 +1,226 @@
+{
+  "base": "https://arvoters.github.io/cards/",
+  "cards": {
+    "act-236": {
+      "report": "https://fbrssqcgqpwstibfdwkb.supabase.co/storage/v1/object/public/SpecialReports/ar-direct-democracy/act-236/act-236_o.pdf",
+      "title": "Act 236 \u2014 The County Signature Rule \u2014 Overview"
+    },
+    "ano-oversight": {
+      "report": "https://fbrssqcgqpwstibfdwkb.supabase.co/storage/v1/object/public/SpecialReports/ar-electric-grid/ano-oversight/ano-oversight_o.pdf",
+      "title": "Arkansas Nuclear One \u2014 2026 NRC Annual Assessment \u2014 Overview"
+    },
+    "anrc-water-bond-2026": {
+      "report": "https://fbrssqcgqpwstibfdwkb.supabase.co/storage/v1/object/public/SpecialReports/ar-direct-democracy/anrc-water-bond-2026/anrc-water-bond-2026_o.pdf",
+      "title": "ANRC Water and Waste Disposal Bond Question (Act 578 of 2025) \u2014 Overview"
+    },
+    "ar-river": {
+      "report": "https://fbrssqcgqpwstibfdwkb.supabase.co/storage/v1/object/public/SpecialReports/ai-data-centers-ar/ar-river/ar-river_o.pdf",
+      "title": "Central Arkansas Water & the Data Centers \u2014 Overview"
+    },
+    "ballot-race-2026": {
+      "report": "https://fbrssqcgqpwstibfdwkb.supabase.co/storage/v1/object/public/SpecialReports/ar-direct-democracy/ballot-race-2026/ballot-race-2026_o.pdf",
+      "title": "Arkansas's 2026 Statewide Ballot \u2014 Overview"
+    },
+    "canvassing-jester": {
+      "report": "https://fbrssqcgqpwstibfdwkb.supabase.co/storage/v1/object/public/SpecialReports/ar-direct-democracy/canvassing-jester/canvassing-jester_o.pdf",
+      "title": "Canvassing Laws \u2014 LWV of Arkansas v. Jester \u2014 Overview"
+    },
+    "carroll-county": {
+      "report": "https://fbrssqcgqpwstibfdwkb.supabase.co/storage/v1/object/public/SpecialReports/ai-data-centers-ar/carroll-county/carroll-county_o.pdf",
+      "title": "Carroll County Data Center Moratorium (Emergency Ordinance 2026-17) \u2014 Overview"
+    },
+    "citizens-only-voting-amendment-2026": {
+      "report": "https://fbrssqcgqpwstibfdwkb.supabase.co/storage/v1/object/public/SpecialReports/ar-direct-democracy/citizens-only-voting-amendment-2026/citizens-only-voting-amendment-2026_o.pdf",
+      "title": "The Citizens Only Voting Amendment (HJR 1018 of 2025) \u2014 Overview"
+    },
+    "citizens-only-voting-amendment-2026-p": {
+      "report": "https://fbrssqcgqpwstibfdwkb.supabase.co/storage/v1/object/public/SpecialReports/ar-direct-democracy/citizens-only-voting-amendment-2026/citizens-only-voting-amendment-2026_p.pdf",
+      "title": "The Citizens Only Voting Amendment (HJR 1018 of 2025) \u2014 Perspectives"
+    },
+    "citizens-only-voting-amendment-2026-s": {
+      "report": "https://fbrssqcgqpwstibfdwkb.supabase.co/storage/v1/object/public/SpecialReports/ar-direct-democracy/citizens-only-voting-amendment-2026/citizens-only-voting-amendment-2026_s.pdf",
+      "title": "The Citizens Only Voting Amendment (HJR 1018 of 2025) \u2014 Summary"
+    },
+    "clarksville": {
+      "report": "https://fbrssqcgqpwstibfdwkb.supabase.co/storage/v1/object/public/SpecialReports/ai-data-centers-ar/clarksville/clarksville_o.pdf",
+      "title": "Clarksville / Serverfarm Data Center \u2014 Overview"
+    },
+    "clarksville-p": {
+      "report": "https://fbrssqcgqpwstibfdwkb.supabase.co/storage/v1/object/public/SpecialReports/ai-data-centers-ar/clarksville/clarksville_p.pdf",
+      "title": "Clarksville / Serverfarm Data Center \u2014 Perspectives"
+    },
+    "clarksville-s": {
+      "report": "https://fbrssqcgqpwstibfdwkb.supabase.co/storage/v1/object/public/SpecialReports/ai-data-centers-ar/clarksville/clarksville_s.pdf",
+      "title": "Clarksville / Serverfarm Data Center \u2014 Summary"
+    },
+    "conway": {
+      "report": "https://fbrssqcgqpwstibfdwkb.supabase.co/storage/v1/object/public/SpecialReports/ai-data-centers-ar/conway/conway_o.pdf",
+      "title": "Conway AI Data Center \u2014 Overview"
+    },
+    "conway-p": {
+      "report": "https://fbrssqcgqpwstibfdwkb.supabase.co/storage/v1/object/public/SpecialReports/ai-data-centers-ar/conway/conway_p.pdf",
+      "title": "Conway AI Data Center \u2014 Perspectives"
+    },
+    "conway-s": {
+      "report": "https://fbrssqcgqpwstibfdwkb.supabase.co/storage/v1/object/public/SpecialReports/ai-data-centers-ar/conway/conway_s.pdf",
+      "title": "Conway AI Data Center \u2014 Summary"
+    },
+    "coop-grid-stress": {
+      "report": "https://fbrssqcgqpwstibfdwkb.supabase.co/storage/v1/object/public/SpecialReports/ar-electric-grid/coop-grid-stress/coop-grid-stress_o.pdf",
+      "title": "Rural Electric Co-op Grid Stress \u2014 Overview"
+    },
+    "eaton-nlr-enclosures": {
+      "report": "https://fbrssqcgqpwstibfdwkb.supabase.co/storage/v1/object/public/SpecialReports/ar-electric-grid/eaton-nlr-enclosures/eaton-nlr-enclosures_o.pdf",
+      "title": "Eaton / North Little Rock Enclosures Plant \u2014 Overview"
+    },
+    "econ-dev-amendment-2026": {
+      "report": "https://fbrssqcgqpwstibfdwkb.supabase.co/storage/v1/object/public/SpecialReports/ar-direct-democracy/econ-dev-amendment-2026/econ-dev-amendment-2026_o.pdf",
+      "title": "Issue 3 \u2014 Economic Development Districts Amendment (SJR 15 of 2025) \u2014 Overview"
+    },
+    "econ-dev-amendment-2026-p": {
+      "report": "https://fbrssqcgqpwstibfdwkb.supabase.co/storage/v1/object/public/SpecialReports/ar-direct-democracy/econ-dev-amendment-2026/econ-dev-amendment-2026_p.pdf",
+      "title": "Issue 3 \u2014 Economic Development Districts Amendment (SJR 15 of 2025) \u2014 Perspectives"
+    },
+    "econ-dev-amendment-2026-s": {
+      "report": "https://fbrssqcgqpwstibfdwkb.supabase.co/storage/v1/object/public/SpecialReports/ar-direct-democracy/econ-dev-amendment-2026/econ-dev-amendment-2026_s.pdf",
+      "title": "Issue 3 \u2014 Economic Development Districts Amendment (SJR 15 of 2025) \u2014 Summary"
+    },
+    "entergy-rate-review": {
+      "report": "https://fbrssqcgqpwstibfdwkb.supabase.co/storage/v1/object/public/SpecialReports/ar-electric-grid/entergy-rate-review/entergy-rate-review_o.pdf",
+      "title": "Entergy Arkansas Rate Review (APSC 26-001-U) \u2014 Overview"
+    },
+    "fayetteville": {
+      "report": "https://fbrssqcgqpwstibfdwkb.supabase.co/storage/v1/object/public/SpecialReports/ai-data-centers-ar/fayetteville/fayetteville_o.pdf",
+      "title": "Fayetteville \u2014 Data Center Regulations and the Water Service Area \u2014 Overview"
+    },
+    "fayetteville-p": {
+      "report": "https://fbrssqcgqpwstibfdwkb.supabase.co/storage/v1/object/public/SpecialReports/ai-data-centers-ar/fayetteville/fayetteville_p.pdf",
+      "title": "Fayetteville \u2014 Data Center Regulations and the Water Service Area \u2014 Perspectives"
+    },
+    "fayetteville-s": {
+      "report": "https://fbrssqcgqpwstibfdwkb.supabase.co/storage/v1/object/public/SpecialReports/ai-data-centers-ar/fayetteville/fayetteville_s.pdf",
+      "title": "Fayetteville \u2014 Data Center Regulations and the Water Service Area \u2014 Summary"
+    },
+    "household-economics": {
+      "report": "https://fbrssqcgqpwstibfdwkb.supabase.co/storage/v1/object/public/SpecialReports/ar-economics/household-economics/household-economics_o.pdf",
+      "title": "Arkansas Household Economics \u2014 ALICE \u2014 Overview"
+    },
+    "hybar-osceola": {
+      "report": "https://fbrssqcgqpwstibfdwkb.supabase.co/storage/v1/object/public/SpecialReports/ar-electric-grid/hybar-osceola/hybar-osceola_o.pdf",
+      "title": "Hybar / Osceola Steel Mill \u2014 Overview"
+    },
+    "ica-a14": {
+      "report": "https://fbrssqcgqpwstibfdwkb.supabase.co/storage/v1/object/public/SpecialReports/ica/ICA-A14-2026/ICA-A14-2026_o.pdf",
+      "title": "The Arkansas Educational Rights Amendment of 2026 \u2014 Overview"
+    },
+    "ica-a14-p": {
+      "report": "https://fbrssqcgqpwstibfdwkb.supabase.co/storage/v1/object/public/SpecialReports/ica/ICA-A14-2026/ICA-A14-2026_p.pdf",
+      "title": "The Arkansas Educational Rights Amendment of 2026 \u2014 Perspectives"
+    },
+    "ica-a14-s": {
+      "report": "https://fbrssqcgqpwstibfdwkb.supabase.co/storage/v1/object/public/SpecialReports/ica/ICA-A14-2026/ICA-A14-2026_s.pdf",
+      "title": "The Arkansas Educational Rights Amendment of 2026 \u2014 Summary"
+    },
+    "independence-county": {
+      "report": "https://fbrssqcgqpwstibfdwkb.supabase.co/storage/v1/object/public/SpecialReports/ai-data-centers-ar/independence-county/independence-county_o.pdf",
+      "title": "Independence County Data Center Moratorium (Ordinance 2026-21) \u2014 Overview"
+    },
+    "jefferson-county": {
+      "report": "https://fbrssqcgqpwstibfdwkb.supabase.co/storage/v1/object/public/SpecialReports/ai-data-centers-ar/jefferson-county/jefferson-county_o.pdf",
+      "title": "Jefferson County & the Data-Center Power Supply \u2014 Overview"
+    },
+    "keep-and-bear-arms-amendment-2026": {
+      "report": "https://fbrssqcgqpwstibfdwkb.supabase.co/storage/v1/object/public/SpecialReports/ar-direct-democracy/keep-and-bear-arms-amendment-2026/keep-and-bear-arms-amendment-2026_o.pdf",
+      "title": "Right to Keep and Bear Arms Amendment (SJR 11 of 2025) \u2014 Overview"
+    },
+    "keep-and-bear-arms-amendment-2026-p": {
+      "report": "https://fbrssqcgqpwstibfdwkb.supabase.co/storage/v1/object/public/SpecialReports/ar-direct-democracy/keep-and-bear-arms-amendment-2026/keep-and-bear-arms-amendment-2026_p.pdf",
+      "title": "Right to Keep and Bear Arms Amendment (SJR 11 of 2025) \u2014 Perspectives"
+    },
+    "keep-and-bear-arms-amendment-2026-s": {
+      "report": "https://fbrssqcgqpwstibfdwkb.supabase.co/storage/v1/object/public/SpecialReports/ar-direct-democracy/keep-and-bear-arms-amendment-2026/keep-and-bear-arms-amendment-2026_s.pdf",
+      "title": "Right to Keep and Bear Arms Amendment (SJR 11 of 2025) \u2014 Summary"
+    },
+    "large-load-cost-allocation": {
+      "report": "https://fbrssqcgqpwstibfdwkb.supabase.co/storage/v1/object/public/SpecialReports/ar-electric-grid/large-load-cost-allocation/large-load-cost-allocation_o.pdf",
+      "title": "Large-Load Cost Allocation \u2014 Who Pays for the Grid \u2014 Overview"
+    },
+    "leg-power-good-day-farm": {
+      "report": "https://fbrssqcgqpwstibfdwkb.supabase.co/storage/v1/object/public/SpecialReports/ar-direct-democracy/leg-power-good-day-farm/leg-power-good-day-farm_o.pdf",
+      "title": "Legislative Power Over Voter-Approved Amendments \u2014 Overview"
+    },
+    "literacy": {
+      "report": "https://fbrssqcgqpwstibfdwkb.supabase.co/storage/v1/object/public/SpecialReports/ar-economics/literacy/literacy_o.pdf",
+      "title": "Arkansas Literacy \u2014 Reading Proficiency \u2014 Overview"
+    },
+    "lr-wrightsville": {
+      "report": "https://fbrssqcgqpwstibfdwkb.supabase.co/storage/v1/object/public/SpecialReports/ai-data-centers-ar/lr-wrightsville/lr-wrightsville_o.pdf",
+      "title": "Wrightsville / AVAIO \u201cProject Leo\u201d \u2014 Overview"
+    },
+    "medicaid-work-requirement": {
+      "report": "https://fbrssqcgqpwstibfdwkb.supabase.co/storage/v1/object/public/SpecialReports/ar-health-access/medicaid-work-requirement/medicaid-work-requirement_o.pdf",
+      "title": "ARHOME Work Requirement \u2014 Overview"
+    },
+    "miso-accreditation": {
+      "report": "https://fbrssqcgqpwstibfdwkb.supabase.co/storage/v1/object/public/SpecialReports/ar-electric-grid/miso-accreditation/miso-accreditation_o.pdf",
+      "title": "MISO Capacity Accreditation \u2014 Arkansas Exposure \u2014 Overview"
+    },
+    "port-of-lr": {
+      "report": "https://fbrssqcgqpwstibfdwkb.supabase.co/storage/v1/object/public/SpecialReports/ai-data-centers-ar/port-of-lr/port-of-lr_o.pdf",
+      "title": "Port of Little Rock / Google Data Center \u2014 Overview"
+    },
+    "port-of-lr-p": {
+      "report": "https://fbrssqcgqpwstibfdwkb.supabase.co/storage/v1/object/public/SpecialReports/ai-data-centers-ar/port-of-lr/port-of-lr_p.pdf",
+      "title": "Port of Little Rock / Google Data Center \u2014 Perspectives"
+    },
+    "port-of-lr-s": {
+      "report": "https://fbrssqcgqpwstibfdwkb.supabase.co/storage/v1/object/public/SpecialReports/ai-data-centers-ar/port-of-lr/port-of-lr_s.pdf",
+      "title": "Port of Little Rock / Google Data Center \u2014 Summary"
+    },
+    "pulaski-county": {
+      "report": "https://fbrssqcgqpwstibfdwkb.supabase.co/storage/v1/object/public/SpecialReports/ai-data-centers-ar/pulaski-county/pulaski-county_o.pdf",
+      "title": "Pulaski County \u2014 Data-Center Moratorium \u2014 Overview"
+    },
+    "pulaski-county-p": {
+      "report": "https://fbrssqcgqpwstibfdwkb.supabase.co/storage/v1/object/public/SpecialReports/ai-data-centers-ar/pulaski-county/pulaski-county_p.pdf",
+      "title": "Pulaski County \u2014 Data-Center Moratorium \u2014 Perspectives"
+    },
+    "pulaski-county-s": {
+      "report": "https://fbrssqcgqpwstibfdwkb.supabase.co/storage/v1/object/public/SpecialReports/ai-data-centers-ar/pulaski-county/pulaski-county_s.pdf",
+      "title": "Pulaski County \u2014 Data-Center Moratorium \u2014 Summary"
+    },
+    "rural-hospitals": {
+      "report": "https://fbrssqcgqpwstibfdwkb.supabase.co/storage/v1/object/public/SpecialReports/ar-health-access/rural-hospitals/rural-hospitals_o.pdf",
+      "title": "Rural Hospital Service Lines \u2014 Overview"
+    },
+    "russellville": {
+      "report": "https://fbrssqcgqpwstibfdwkb.supabase.co/storage/v1/object/public/SpecialReports/ai-data-centers-ar/russellville/russellville_o.pdf",
+      "title": "Russellville Data Center Moratorium (Ordinance 2566) \u2014 Overview"
+    },
+    "statewide-general": {
+      "report": "https://fbrssqcgqpwstibfdwkb.supabase.co/storage/v1/object/public/SpecialReports/ai-data-centers-ar/statewide-general/statewide-general_o.pdf",
+      "title": "Statewide \u2014 general issues \u2014 Overview"
+    },
+    "texarkana-millwood-water-sale": {
+      "report": "https://fbrssqcgqpwstibfdwkb.supabase.co/storage/v1/object/public/SpecialReports/ar-water-resources/texarkana-millwood-water-sale/texarkana-millwood-water-sale_o.pdf",
+      "title": "Texarkana \u2014 Proposed Millwood Lake Water Sale to Texas \u2014 Overview"
+    },
+    "union-county": {
+      "report": "https://fbrssqcgqpwstibfdwkb.supabase.co/storage/v1/object/public/SpecialReports/ai-data-centers-ar/union-county/union-county_o.pdf",
+      "title": "Union County Data Center Moratorium and Water/Noise Regulations (Ordinances 1795 and 1801) \u2014 Overview"
+    },
+    "west-memphis": {
+      "report": "https://fbrssqcgqpwstibfdwkb.supabase.co/storage/v1/object/public/SpecialReports/ai-data-centers-ar/west-memphis/west-memphis_o.pdf",
+      "title": "West Memphis / Google Data Center \u2014 Overview"
+    },
+    "west-memphis-p": {
+      "report": "https://fbrssqcgqpwstibfdwkb.supabase.co/storage/v1/object/public/SpecialReports/ai-data-centers-ar/west-memphis/west-memphis_p.pdf",
+      "title": "West Memphis / Google Data Center \u2014 Perspectives"
+    },
+    "west-memphis-s": {
+      "report": "https://fbrssqcgqpwstibfdwkb.supabase.co/storage/v1/object/public/SpecialReports/ai-data-centers-ar/west-memphis/west-memphis_s.pdf",
+      "title": "West Memphis / Google Data Center \u2014 Summary"
+    }
+  },
+  "schema": "arvoters.fb.card/1"
+}
