@@ -213,13 +213,9 @@
       "report": "https://fbrssqcgqpwstibfdwkb.supabase.co/storage/v1/object/public/SpecialReports/ai-data-centers-ar/west-memphis/west-memphis_o.pdf",
       "title": "West Memphis / Google Data Center \u2014 Overview"
     },
-    "west-memphis-p": {
-      "report": "https://fbrssqcgqpwstibfdwkb.supabase.co/storage/v1/object/public/SpecialReports/ai-data-centers-ar/west-memphis/west-memphis_p.pdf",
-      "title": "West Memphis / Google Data Center \u2014 Perspectives"
-    },
-    "west-memphis-s": {
-      "report": "https://fbrssqcgqpwstibfdwkb.supabase.co/storage/v1/object/public/SpecialReports/ai-data-centers-ar/west-memphis/west-memphis_s.pdf",
-      "title": "West Memphis / Google Data Center \u2014 Summary"
+    "west-memphis-a": {
+      "report": "https://fbrssqcgqpwstibfdwkb.supabase.co/storage/v1/object/public/SpecialReports/ai-data-centers-ar/west-memphis/west-memphis_a.pdf",
+      "title": "West Memphis / Google Data Center \u2014 Analysis"
     }
   },
   "schema": "arvoters.fb.card/1"
