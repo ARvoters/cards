@@ -169,6 +169,10 @@
       "report": "https://fbrssqcgqpwstibfdwkb.supabase.co/storage/v1/object/public/SpecialReports/ar-health-access/medicaid-work-requirement/medicaid-work-requirement_o.pdf",
       "title": "ARHOME Work Requirement \u2014 Overview"
     },
+    "medicaid-work-requirement-a": {
+      "report": "https://fbrssqcgqpwstibfdwkb.supabase.co/storage/v1/object/public/SpecialReports/ar-health-access/medicaid-work-requirement/medicaid-work-requirement_a.pdf",
+      "title": "ARHOME Work Requirement \u2014 Analysis"
+    },
     "miso-accreditation": {
       "report": "https://fbrssqcgqpwstibfdwkb.supabase.co/storage/v1/object/public/SpecialReports/ar-electric-grid/miso-accreditation/miso-accreditation_o.pdf",
       "title": "MISO Capacity Accreditation \u2014 Arkansas Exposure \u2014 Overview"
