@@ -17,6 +17,14 @@
       "report": "https://fbrssqcgqpwstibfdwkb.supabase.co/storage/v1/object/public/SpecialReports/ai-data-centers-ar/ar-river/ar-river_o.pdf",
       "title": "Central Arkansas Water & the Data Centers \u2014 Overview"
     },
+    "arhome-replacement": {
+      "report": "https://fbrssqcgqpwstibfdwkb.supabase.co/storage/v1/object/public/SpecialReports/ar-health-access/arhome-replacement/arhome-replacement_o.pdf",
+      "title": "ARHOME Replacement \u2014 Overview"
+    },
+    "arhome-replacement-a": {
+      "report": "https://fbrssqcgqpwstibfdwkb.supabase.co/storage/v1/object/public/SpecialReports/ar-health-access/arhome-replacement/arhome-replacement_a.pdf",
+      "title": "ARHOME Replacement \u2014 Analysis"
+    },
     "ballot-race-2026": {
       "report": "https://fbrssqcgqpwstibfdwkb.supabase.co/storage/v1/object/public/SpecialReports/ar-direct-democracy/ballot-race-2026/ballot-race-2026_o.pdf",
       "title": "Arkansas's 2026 Statewide Ballot \u2014 Overview"
