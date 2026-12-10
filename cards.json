@@ -65,13 +65,9 @@
       "report": "https://fbrssqcgqpwstibfdwkb.supabase.co/storage/v1/object/public/SpecialReports/ai-data-centers-ar/conway/conway_o.pdf",
       "title": "Conway AI Data Center \u2014 Overview"
     },
-    "conway-p": {
-      "report": "https://fbrssqcgqpwstibfdwkb.supabase.co/storage/v1/object/public/SpecialReports/ai-data-centers-ar/conway/conway_p.pdf",
-      "title": "Conway AI Data Center \u2014 Perspectives"
-    },
-    "conway-s": {
-      "report": "https://fbrssqcgqpwstibfdwkb.supabase.co/storage/v1/object/public/SpecialReports/ai-data-centers-ar/conway/conway_s.pdf",
-      "title": "Conway AI Data Center \u2014 Summary"
+    "conway-a": {
+      "report": "https://fbrssqcgqpwstibfdwkb.supabase.co/storage/v1/object/public/SpecialReports/ai-data-centers-ar/conway/conway_a.pdf",
+      "title": "Conway AI Data Center \u2014 Analysis"
     },
     "coop-grid-stress": {
       "report": "https://fbrssqcgqpwstibfdwkb.supabase.co/storage/v1/object/public/SpecialReports/ar-electric-grid/coop-grid-stress/coop-grid-stress_o.pdf",
