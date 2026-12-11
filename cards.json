@@ -189,13 +189,9 @@
       "report": "https://fbrssqcgqpwstibfdwkb.supabase.co/storage/v1/object/public/SpecialReports/ai-data-centers-ar/pulaski-county/pulaski-county_o.pdf",
       "title": "Pulaski County \u2014 Data-Center Moratorium \u2014 Overview"
     },
-    "pulaski-county-p": {
-      "report": "https://fbrssqcgqpwstibfdwkb.supabase.co/storage/v1/object/public/SpecialReports/ai-data-centers-ar/pulaski-county/pulaski-county_p.pdf",
-      "title": "Pulaski County \u2014 Data-Center Moratorium \u2014 Perspectives"
-    },
-    "pulaski-county-s": {
-      "report": "https://fbrssqcgqpwstibfdwkb.supabase.co/storage/v1/object/public/SpecialReports/ai-data-centers-ar/pulaski-county/pulaski-county_s.pdf",
-      "title": "Pulaski County \u2014 Data-Center Moratorium \u2014 Summary"
+    "pulaski-county-a": {
+      "report": "https://fbrssqcgqpwstibfdwkb.supabase.co/storage/v1/object/public/SpecialReports/ai-data-centers-ar/pulaski-county/pulaski-county_a.pdf",
+      "title": "Pulaski County \u2014 Data-Center Moratorium \u2014 Analysis"
     },
     "rural-hospitals": {
       "report": "https://fbrssqcgqpwstibfdwkb.supabase.co/storage/v1/object/public/SpecialReports/ar-health-access/rural-hospitals/rural-hospitals_o.pdf",
