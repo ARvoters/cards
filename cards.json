@@ -97,13 +97,9 @@
       "report": "https://fbrssqcgqpwstibfdwkb.supabase.co/storage/v1/object/public/SpecialReports/ai-data-centers-ar/fayetteville/fayetteville_o.pdf",
       "title": "Fayetteville \u2014 Data Center Regulations and the Water Service Area \u2014 Overview"
     },
-    "fayetteville-p": {
-      "report": "https://fbrssqcgqpwstibfdwkb.supabase.co/storage/v1/object/public/SpecialReports/ai-data-centers-ar/fayetteville/fayetteville_p.pdf",
-      "title": "Fayetteville \u2014 Data Center Regulations and the Water Service Area \u2014 Perspectives"
-    },
-    "fayetteville-s": {
-      "report": "https://fbrssqcgqpwstibfdwkb.supabase.co/storage/v1/object/public/SpecialReports/ai-data-centers-ar/fayetteville/fayetteville_s.pdf",
-      "title": "Fayetteville \u2014 Data Center Regulations and the Water Service Area \u2014 Summary"
+    "fayetteville-a": {
+      "report": "https://fbrssqcgqpwstibfdwkb.supabase.co/storage/v1/object/public/SpecialReports/ai-data-centers-ar/fayetteville/fayetteville_a.pdf",
+      "title": "Fayetteville \u2014 Data Center Regulations and the Water Service Area \u2014 Analysis"
     },
     "household-economics": {
       "report": "https://fbrssqcgqpwstibfdwkb.supabase.co/storage/v1/object/public/SpecialReports/ar-economics/household-economics/household-economics_o.pdf",
