@@ -37,6 +37,10 @@
       "report": "https://fbrssqcgqpwstibfdwkb.supabase.co/storage/v1/object/public/SpecialReports/ai-data-centers-ar/carroll-county/carroll-county_o.pdf",
       "title": "Carroll County Data Center Moratorium (Emergency Ordinance 2026-17) \u2014 Overview"
     },
+    "carroll-county-a": {
+      "report": "https://fbrssqcgqpwstibfdwkb.supabase.co/storage/v1/object/public/SpecialReports/ai-data-centers-ar/carroll-county/carroll-county_a.pdf",
+      "title": "Carroll County Data Center Moratorium (Emergency Ordinance 2026-17) \u2014 Analysis"
+    },
     "citizens-only-voting-amendment-2026": {
       "report": "https://fbrssqcgqpwstibfdwkb.supabase.co/storage/v1/object/public/SpecialReports/ar-direct-democracy/citizens-only-voting-amendment-2026/citizens-only-voting-amendment-2026_o.pdf",
       "title": "The Citizens Only Voting Amendment (HJR 1018 of 2025) \u2014 Overview"
