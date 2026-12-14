@@ -45,14 +45,6 @@
       "report": "https://fbrssqcgqpwstibfdwkb.supabase.co/storage/v1/object/public/SpecialReports/ar-direct-democracy/citizens-only-voting-amendment-2026/citizens-only-voting-amendment-2026_o.pdf",
       "title": "The Citizens Only Voting Amendment (HJR 1018 of 2025) \u2014 Overview"
     },
-    "citizens-only-voting-amendment-2026-p": {
-      "report": "https://fbrssqcgqpwstibfdwkb.supabase.co/storage/v1/object/public/SpecialReports/ar-direct-democracy/citizens-only-voting-amendment-2026/citizens-only-voting-amendment-2026_p.pdf",
-      "title": "The Citizens Only Voting Amendment (HJR 1018 of 2025) \u2014 Perspectives"
-    },
-    "citizens-only-voting-amendment-2026-s": {
-      "report": "https://fbrssqcgqpwstibfdwkb.supabase.co/storage/v1/object/public/SpecialReports/ar-direct-democracy/citizens-only-voting-amendment-2026/citizens-only-voting-amendment-2026_s.pdf",
-      "title": "The Citizens Only Voting Amendment (HJR 1018 of 2025) \u2014 Summary"
-    },
     "clarksville": {
       "report": "https://fbrssqcgqpwstibfdwkb.supabase.co/storage/v1/object/public/SpecialReports/ai-data-centers-ar/clarksville/clarksville_o.pdf",
       "title": "Clarksville / Serverfarm Data Center \u2014 Overview"
@@ -84,14 +76,6 @@
     "econ-dev-amendment-2026": {
       "report": "https://fbrssqcgqpwstibfdwkb.supabase.co/storage/v1/object/public/SpecialReports/ar-direct-democracy/econ-dev-amendment-2026/econ-dev-amendment-2026_o.pdf",
       "title": "Issue 3 \u2014 Economic Development Districts Amendment (SJR 15 of 2025) \u2014 Overview"
-    },
-    "econ-dev-amendment-2026-p": {
-      "report": "https://fbrssqcgqpwstibfdwkb.supabase.co/storage/v1/object/public/SpecialReports/ar-direct-democracy/econ-dev-amendment-2026/econ-dev-amendment-2026_p.pdf",
-      "title": "Issue 3 \u2014 Economic Development Districts Amendment (SJR 15 of 2025) \u2014 Perspectives"
-    },
-    "econ-dev-amendment-2026-s": {
-      "report": "https://fbrssqcgqpwstibfdwkb.supabase.co/storage/v1/object/public/SpecialReports/ar-direct-democracy/econ-dev-amendment-2026/econ-dev-amendment-2026_s.pdf",
-      "title": "Issue 3 \u2014 Economic Development Districts Amendment (SJR 15 of 2025) \u2014 Summary"
     },
     "entergy-rate-review": {
       "report": "https://fbrssqcgqpwstibfdwkb.supabase.co/storage/v1/object/public/SpecialReports/ar-electric-grid/entergy-rate-review/entergy-rate-review_o.pdf",
@@ -140,14 +124,6 @@
     "keep-and-bear-arms-amendment-2026": {
       "report": "https://fbrssqcgqpwstibfdwkb.supabase.co/storage/v1/object/public/SpecialReports/ar-direct-democracy/keep-and-bear-arms-amendment-2026/keep-and-bear-arms-amendment-2026_o.pdf",
       "title": "Right to Keep and Bear Arms Amendment (SJR 11 of 2025) \u2014 Overview"
-    },
-    "keep-and-bear-arms-amendment-2026-p": {
-      "report": "https://fbrssqcgqpwstibfdwkb.supabase.co/storage/v1/object/public/SpecialReports/ar-direct-democracy/keep-and-bear-arms-amendment-2026/keep-and-bear-arms-amendment-2026_p.pdf",
-      "title": "Right to Keep and Bear Arms Amendment (SJR 11 of 2025) \u2014 Perspectives"
-    },
-    "keep-and-bear-arms-amendment-2026-s": {
-      "report": "https://fbrssqcgqpwstibfdwkb.supabase.co/storage/v1/object/public/SpecialReports/ar-direct-democracy/keep-and-bear-arms-amendment-2026/keep-and-bear-arms-amendment-2026_s.pdf",
-      "title": "Right to Keep and Bear Arms Amendment (SJR 11 of 2025) \u2014 Summary"
     },
     "large-load-cost-allocation": {
       "report": "https://fbrssqcgqpwstibfdwkb.supabase.co/storage/v1/object/public/SpecialReports/ar-electric-grid/large-load-cost-allocation/large-load-cost-allocation_o.pdf",
