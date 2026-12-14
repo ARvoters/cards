@@ -129,6 +129,10 @@
       "report": "https://fbrssqcgqpwstibfdwkb.supabase.co/storage/v1/object/public/SpecialReports/ai-data-centers-ar/independence-county/independence-county_o.pdf",
       "title": "Independence County Data Center Moratorium (Ordinance 2026-21) \u2014 Overview"
     },
+    "independence-county-a": {
+      "report": "https://fbrssqcgqpwstibfdwkb.supabase.co/storage/v1/object/public/SpecialReports/ai-data-centers-ar/independence-county/independence-county_a.pdf",
+      "title": "Independence County Data Center Moratorium (Ordinance 2026-21) \u2014 Analysis"
+    },
     "jefferson-county": {
       "report": "https://fbrssqcgqpwstibfdwkb.supabase.co/storage/v1/object/public/SpecialReports/ai-data-centers-ar/jefferson-county/jefferson-county_o.pdf",
       "title": "Jefferson County & the Data-Center Power Supply \u2014 Overview"
