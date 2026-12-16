@@ -17,6 +17,10 @@
       "report": "https://fbrssqcgqpwstibfdwkb.supabase.co/storage/v1/object/public/SpecialReports/ai-data-centers-ar/ar-river/ar-river_o.pdf",
       "title": "Central Arkansas Water & the Data Centers \u2014 Overview"
     },
+    "ar-river-a": {
+      "report": "https://fbrssqcgqpwstibfdwkb.supabase.co/storage/v1/object/public/SpecialReports/ai-data-centers-ar/ar-river/ar-river_a.pdf",
+      "title": "Central Arkansas Water & the Data Centers \u2014 Analysis"
+    },
     "arhome-replacement": {
       "report": "https://fbrssqcgqpwstibfdwkb.supabase.co/storage/v1/object/public/SpecialReports/ar-health-access/arhome-replacement/arhome-replacement_o.pdf",
       "title": "ARHOME Replacement \u2014 Overview"
