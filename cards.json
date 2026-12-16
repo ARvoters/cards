@@ -49,13 +49,9 @@
       "report": "https://fbrssqcgqpwstibfdwkb.supabase.co/storage/v1/object/public/SpecialReports/ai-data-centers-ar/clarksville/clarksville_o.pdf",
       "title": "Clarksville / Serverfarm Data Center \u2014 Overview"
     },
-    "clarksville-p": {
-      "report": "https://fbrssqcgqpwstibfdwkb.supabase.co/storage/v1/object/public/SpecialReports/ai-data-centers-ar/clarksville/clarksville_p.pdf",
-      "title": "Clarksville / Serverfarm Data Center \u2014 Perspectives"
-    },
-    "clarksville-s": {
-      "report": "https://fbrssqcgqpwstibfdwkb.supabase.co/storage/v1/object/public/SpecialReports/ai-data-centers-ar/clarksville/clarksville_s.pdf",
-      "title": "Clarksville / Serverfarm Data Center \u2014 Summary"
+    "clarksville-a": {
+      "report": "https://fbrssqcgqpwstibfdwkb.supabase.co/storage/v1/object/public/SpecialReports/ai-data-centers-ar/clarksville/clarksville_a.pdf",
+      "title": "Clarksville / Serverfarm Data Center \u2014 Analysis"
     },
     "conway": {
       "report": "https://fbrssqcgqpwstibfdwkb.supabase.co/storage/v1/object/public/SpecialReports/ai-data-centers-ar/conway/conway_o.pdf",
