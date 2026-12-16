@@ -189,6 +189,10 @@
       "report": "https://fbrssqcgqpwstibfdwkb.supabase.co/storage/v1/object/public/SpecialReports/ar-water-resources/texarkana-millwood-water-sale/texarkana-millwood-water-sale_o.pdf",
       "title": "Texarkana \u2014 Proposed Millwood Lake Water Sale to Texas \u2014 Overview"
     },
+    "texarkana-millwood-water-sale-a": {
+      "report": "https://fbrssqcgqpwstibfdwkb.supabase.co/storage/v1/object/public/SpecialReports/ar-water-resources/texarkana-millwood-water-sale/texarkana-millwood-water-sale_a.pdf",
+      "title": "Texarkana \u2014 Proposed Millwood Lake Water Sale to Texas \u2014 Analysis"
+    },
     "union-county": {
       "report": "https://fbrssqcgqpwstibfdwkb.supabase.co/storage/v1/object/public/SpecialReports/ai-data-centers-ar/union-county/union-county_o.pdf",
       "title": "Union County Data Center Moratorium and Water/Noise Regulations (Ordinances 1795 and 1801) \u2014 Overview"
