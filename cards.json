@@ -155,15 +155,11 @@
     },
     "port-of-lr": {
       "report": "https://fbrssqcgqpwstibfdwkb.supabase.co/storage/v1/object/public/SpecialReports/ai-data-centers-ar/port-of-lr/port-of-lr_o.pdf",
-      "title": "Port of Little Rock / Google Data Center \u2014 Overview"
+      "title": "Port of Little Rock / Willowbend Capital Data Center \u2014 Overview"
     },
-    "port-of-lr-p": {
-      "report": "https://fbrssqcgqpwstibfdwkb.supabase.co/storage/v1/object/public/SpecialReports/ai-data-centers-ar/port-of-lr/port-of-lr_p.pdf",
-      "title": "Port of Little Rock / Google Data Center \u2014 Perspectives"
-    },
-    "port-of-lr-s": {
-      "report": "https://fbrssqcgqpwstibfdwkb.supabase.co/storage/v1/object/public/SpecialReports/ai-data-centers-ar/port-of-lr/port-of-lr_s.pdf",
-      "title": "Port of Little Rock / Google Data Center \u2014 Summary"
+    "port-of-lr-a": {
+      "report": "https://fbrssqcgqpwstibfdwkb.supabase.co/storage/v1/object/public/SpecialReports/ai-data-centers-ar/port-of-lr/port-of-lr_a.pdf",
+      "title": "Port of Little Rock / Willowbend Capital Data Center \u2014 Analysis"
     },
     "pulaski-county": {
       "report": "https://fbrssqcgqpwstibfdwkb.supabase.co/storage/v1/object/public/SpecialReports/ai-data-centers-ar/pulaski-county/pulaski-county_o.pdf",
