@@ -141,6 +141,10 @@
       "report": "https://fbrssqcgqpwstibfdwkb.supabase.co/storage/v1/object/public/SpecialReports/ai-data-centers-ar/lr-wrightsville/lr-wrightsville_o.pdf",
       "title": "Wrightsville / AVAIO \u201cProject Leo\u201d \u2014 Overview"
     },
+    "lr-wrightsville-a": {
+      "report": "https://fbrssqcgqpwstibfdwkb.supabase.co/storage/v1/object/public/SpecialReports/ai-data-centers-ar/lr-wrightsville/lr-wrightsville_a.pdf",
+      "title": "Wrightsville / AVAIO \u201cProject Leo\u201d \u2014 Analysis"
+    },
     "medicaid-work-requirement": {
       "report": "https://fbrssqcgqpwstibfdwkb.supabase.co/storage/v1/object/public/SpecialReports/ar-health-access/medicaid-work-requirement/medicaid-work-requirement_o.pdf",
       "title": "ARHOME Work Requirement \u2014 Overview"
