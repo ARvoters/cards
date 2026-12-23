@@ -85,6 +85,10 @@
       "report": "https://fbrssqcgqpwstibfdwkb.supabase.co/storage/v1/object/public/SpecialReports/ar-electric-grid/entergy-rate-review/entergy-rate-review_o.pdf",
       "title": "Entergy Arkansas Rate Review (APSC 26-001-U) \u2014 Overview"
     },
+    "entergy-rate-review-a": {
+      "report": "https://fbrssqcgqpwstibfdwkb.supabase.co/storage/v1/object/public/SpecialReports/ar-electric-grid/entergy-rate-review/entergy-rate-review_a.pdf",
+      "title": "Entergy Arkansas Rate Review (APSC 26-001-U) \u2014 Analysis"
+    },
     "fayetteville": {
       "report": "https://fbrssqcgqpwstibfdwkb.supabase.co/storage/v1/object/public/SpecialReports/ai-data-centers-ar/fayetteville/fayetteville_o.pdf",
       "title": "Fayetteville \u2014 Data Center Regulations and the Water Service Area \u2014 Overview"
