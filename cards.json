@@ -129,6 +129,10 @@
       "report": "https://fbrssqcgqpwstibfdwkb.supabase.co/storage/v1/object/public/SpecialReports/ar-electric-grid/large-load-cost-allocation/large-load-cost-allocation_o.pdf",
       "title": "Large-Load Cost Allocation \u2014 Who Pays for the Grid \u2014 Overview"
     },
+    "large-load-cost-allocation-a": {
+      "report": "https://fbrssqcgqpwstibfdwkb.supabase.co/storage/v1/object/public/SpecialReports/ar-electric-grid/large-load-cost-allocation/large-load-cost-allocation_a.pdf",
+      "title": "Large-Load Cost Allocation \u2014 Who Pays for the Grid \u2014 Analysis"
+    },
     "leg-power-good-day-farm": {
       "report": "https://fbrssqcgqpwstibfdwkb.supabase.co/storage/v1/object/public/SpecialReports/ar-direct-democracy/leg-power-good-day-farm/leg-power-good-day-farm_o.pdf",
       "title": "Legislative Power Over Voter-Approved Amendments \u2014 Overview"
