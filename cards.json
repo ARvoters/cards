@@ -129,6 +129,14 @@
       "report": "https://fbrssqcgqpwstibfdwkb.supabase.co/storage/v1/object/public/SpecialReports/ai-data-centers-ar/jefferson-county/jefferson-county_o.pdf",
       "title": "Jefferson County & the Data-Center Power Supply \u2014 Overview"
     },
+    "jobs-act-repeal": {
+      "report": "https://fbrssqcgqpwstibfdwkb.supabase.co/storage/v1/object/public/SpecialReports/ar-electric-grid/jobs-act-repeal/jobs-act-repeal_o.pdf",
+      "title": "Repeal of the 2025 Generating Arkansas Jobs Act \u2014 Overview"
+    },
+    "jobs-act-repeal-a": {
+      "report": "https://fbrssqcgqpwstibfdwkb.supabase.co/storage/v1/object/public/SpecialReports/ar-electric-grid/jobs-act-repeal/jobs-act-repeal_a.pdf",
+      "title": "Repeal of the 2025 Generating Arkansas Jobs Act \u2014 Analysis"
+    },
     "keep-and-bear-arms-amendment-2026": {
       "report": "https://fbrssqcgqpwstibfdwkb.supabase.co/storage/v1/object/public/SpecialReports/ar-direct-democracy/keep-and-bear-arms-amendment-2026/keep-and-bear-arms-amendment-2026_o.pdf",
       "title": "Right to Keep and Bear Arms Amendment (SJR 11 of 2025) \u2014 Overview"
