@@ -105,6 +105,10 @@
       "report": "https://fbrssqcgqpwstibfdwkb.supabase.co/storage/v1/object/public/SpecialReports/ar-electric-grid/hybar-osceola/hybar-osceola_o.pdf",
       "title": "Hybar / Osceola Steel Mill \u2014 Overview"
     },
+    "hybar-osceola-a": {
+      "report": "https://fbrssqcgqpwstibfdwkb.supabase.co/storage/v1/object/public/SpecialReports/ar-electric-grid/hybar-osceola/hybar-osceola_a.pdf",
+      "title": "Hybar / Osceola Steel Mill \u2014 Analysis"
+    },
     "ica-a14": {
       "report": "https://fbrssqcgqpwstibfdwkb.supabase.co/storage/v1/object/public/SpecialReports/ica/ICA-A14-2026/ICA-A14-2026_o.pdf",
       "title": "The Arkansas Educational Rights Amendment of 2026 \u2014 Overview"
