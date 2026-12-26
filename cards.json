@@ -73,6 +73,10 @@
       "report": "https://fbrssqcgqpwstibfdwkb.supabase.co/storage/v1/object/public/SpecialReports/ar-electric-grid/coop-grid-stress/coop-grid-stress_a.pdf",
       "title": "Rural Electric Co-op Grid Stress \u2014 Analysis"
     },
+    "data-center-questions": {
+      "report": "https://reports.arvoters.com/data-center-questions/",
+      "title": "Data Centers in Arkansas: Questions a Council or Quorum Court Can Ask"
+    },
     "eaton-nlr-enclosures": {
       "report": "https://fbrssqcgqpwstibfdwkb.supabase.co/storage/v1/object/public/SpecialReports/ar-electric-grid/eaton-nlr-enclosures/eaton-nlr-enclosures_o.pdf",
       "title": "Eaton / North Little Rock Enclosures Plant \u2014 Overview"
